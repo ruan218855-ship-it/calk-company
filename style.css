@@ -27,3 +27,14 @@ body:not(.perpetua):before{background:radial-gradient(ellipse at 8% 0%,#720d2655
 body:not(.perpetua) main{background:linear-gradient(145deg,#120b18e8,#09070ee0 70%)}
 body:not(.perpetua) .sheet-stats article{background:#100b17d9}body:not(.perpetua) h1 em{text-shadow:0 0 18px #ff204866}body:not(.perpetua) button:hover,body:not(.perpetua) button.active{background:#3c1025;box-shadow:inset 0 -2px var(--accent),0 0 12px #ff24432b}
 @media(prefers-reduced-motion:reduce){.abyss i,.mist{animation:none;will-change:auto}}
+
+/* 0.6.3 — Toxic Signal; restricted to PERPETUA. */
+.toxic-bg{display:none}body.perpetua{--ink:#050A06;--edge:#175a28;--accent:#00FF41;--violet:#008F11;--green:#00FF41;background:#050A06}
+.perpetua .toxic-bg{display:block;position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 75%,#002B0B,transparent 65%),radial-gradient(ellipse at 90% 15%,#002B0B,transparent 60%)}
+.toxic-fog{position:absolute;inset:-30%;background:url('toxic-mist.svg') center/cover;opacity:.52;animation:abyss-drift 37s ease-in-out infinite alternate}.toxic-fog.second{opacity:.27;animation-duration:53s;animation-direction:alternate-reverse}
+.toxic-rain{position:absolute;inset:0;overflow:hidden;mask-image:linear-gradient(90deg,#000 0%,#0005 25%,#0002 50%,#0005 75%,#000 100%)}.toxic-rain span{position:absolute;left:var(--x);top:-55%;font:13px/1.5 monospace;color:#008F11;text-shadow:0 0 8px #00FF41;opacity:.45;animation:toxic-rain var(--t) var(--d) linear infinite}.toxic-rain span:first-line{color:#00FF41}
+@keyframes toxic-rain{to{transform:translateY(160vh)}}
+.toxic-dots i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:#00FF41;box-shadow:0 0 8px #00FF41;animation:abyss-float var(--t) var(--d) linear infinite}
+.toxic-scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 4px,#008F111a 4px 5px)}.toxic-scan:after{content:'';position:absolute;left:0;right:0;height:4px;top:-5%;background:#00FF4130;box-shadow:0 0 22px #008F11;animation:toxic-sweep 17s linear infinite}@keyframes toxic-sweep{to{transform:translateY(110vh)}}
+.perpetua main{background:linear-gradient(145deg,#050a06ed,#002b0be0);border-color:#008F11}.perpetua h1{color:#00FF41;text-shadow:0 0 15px #008F11,2px 0 #008F11}.perpetua button.active,.perpetua button:hover{background:#002B0B;border-color:#00FF41;box-shadow:inset 0 -2px #00FF41,0 0 12px #008F1155}.perpetua:focus-visible,.perpetua :focus-visible{outline-color:#00FF41}
+@media(prefers-reduced-motion:reduce){.toxic-bg *,.toxic-scan:after{animation:none!important}.toxic-rain span{top:0}.toxic-dots i{opacity:.5}}
