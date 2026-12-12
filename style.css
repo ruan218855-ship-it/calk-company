@@ -62,3 +62,12 @@ body.cibiote:not(.perpetua){color-scheme:light;font-family:'Arial Rounded MT Bol
 @media(prefers-reduced-motion:reduce){.cibiote .candy-fog{animation:none}}
 
 body dialog.death-protocol{color:#ffe3e3!important;background:radial-gradient(ellipse at 50% 0%,#530008,#100005 65%,#030002)!important;border:2px solid #b81729!important;box-shadow:0 0 70px #990014!important;border-radius:4px!important;width:min(540px,92vw);max-height:90vh;overflow:auto;font-family:Georgia,serif!important} .death-protocol::backdrop{background:rgba(12,0,3,.88)} .death-inner{position:relative;padding:22px;text-align:center;background:radial-gradient(ellipse at 8% 4%,#a60020aa 0,transparent 28%),radial-gradient(ellipse at 90% 85%,#69001299,transparent 40%);animation:deathPulse 2.6s infinite} .death-inner h2,.death-inner small{color:#ff5368!important;text-shadow:0 0 12px #e00025!important;font-family:Georgia,serif!important} .death-count{font-size:60px;color:#ff304c;font-weight:bold;text-shadow:0 0 25px #a00018} .death-hearts{font-size:32px;color:#ed1238;letter-spacing:8px} .death-controls{display:grid;gap:8px} body .death-protocol button,body .death-protocol select{background:#250008!important;color:#ffe1e5!important;border:1px solid #a52a40!important;border-radius:3px!important;font-family:Georgia,serif!important;text-shadow:none!important;box-shadow:none!important} @keyframes deathPulse{50%{box-shadow:inset 0 0 65px #a00025aa}} @media(prefers-reduced-motion:reduce){.death-inner{animation:none}}
+
+.player-wounds{margin-top:24px;padding:16px;border:1px solid currentColor;border-radius:8px}.pw-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid #8885}.pw-row label{flex:1;min-width:180px;display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}.pw-row input[type=checkbox]{width:auto}.pw-row select{width:auto}.player-wounds output{display:block;margin-top:12px}
+
+/* 0.8.2 - Compact layout and larger character portrait */
+header,nav,main,footer{zoom:.9}
+.portrait-panel{gap:1.1rem;align-items:center}
+.portrait-panel img,.portrait-panel #portraitPlaceholder{width: min(300px,100%);height:auto;aspect-ratio:1;object-fit:contain}
+.portrait-panel img{background:#0002}
+@media(max-width:600px){header,nav,main,footer{zoom:1} .portrait-panel img,.portrait-panel #portraitPlaceholder{width:min(260px,100%)} main{padding:12px} main button,main input,main select{padding:8px}}
