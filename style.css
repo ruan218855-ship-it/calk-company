@@ -94,3 +94,23 @@ body.custom-fog:not(.perpetua) .mist{
  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;mask-mode:alpha
 }
 @media(max-width:650px){header{flex-wrap:wrap;align-items:flex-start}.header-controls{justify-content:flex-start;gap:10px;width:100%}.fog-picker input[type=color]{min-height:40px}}
+
+/* 0.9.8 — shared sheet tabs and editable Raktasura power cards. */
+.sheet-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px;border-bottom:1px solid var(--edge);padding-bottom:8px}
+.sheet-tabs button{min-width:120px;font-weight:650}
+#skillBudget.budget-invalid{color:#ff818c;opacity:1;font-weight:650}
+.sheet-grid input[aria-invalid="true"]{border-color:#e44359;outline:1px solid #e44359}
+.powers-heading{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.powers-heading h3{flex:1;margin:8px 0}
+.powers-heading span,.power-hint,.power-empty{color:var(--muted,#c2b5d1);font-size:.9rem}
+.power-card{border:1px solid var(--edge,#664052);background:var(--panel,#16101f);padding:16px;margin:12px 0;border-radius:8px}
+.power-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 12px}
+.power-name,.power-description{grid-column:1/-1}
+.power-field{margin:3px 0;min-width:0}
+.power-field input,.power-field textarea{width:100%;min-width:0}
+.power-field textarea{font:inherit;color:inherit;background:var(--ink,#211c30);border:1px solid var(--edge,#675579);border-radius:6px;padding:10px;resize:vertical}
+.power-remove{margin-top:12px;font-size:.85rem}
+.npc-power-option{display:flex;align-items:center;gap:8px;margin:12px 0}
+.npc-power-option input{width:auto;accent-color:var(--accent)}
+.perpetua .power-card{background:#07120b}
+@media(max-width:540px){.power-fields{grid-template-columns:1fr}.power-card{padding:12px}.sheet-tabs button{min-width:0;flex:1}}
