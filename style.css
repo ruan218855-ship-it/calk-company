@@ -80,3 +80,18 @@ header,nav,main,footer{zoom:.9}
 .inv-card{border:1px solid var(--line,#664052);padding:12px;margin:12px 0}.inv-card section{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.inv-card textarea{width:100%;min-height:60px}.inv-card input[type=checkbox]{width:auto}.inv-card p{font-weight:bold}
 
 .inv-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,23%);gap:10px;align-items:start}.inv-card section{grid-template-columns:repeat(auto-fit,minmax(120px,1fr));min-width:0}.inv-card>button{grid-column:1;justify-self:start}.inv-damage{grid-column:2;grid-row:1 / span 2;min-width:0;border-left:1px solid var(--line,#664052);padding-left:10px;font-size:.85rem}.inv-damage table{width:100%;border-collapse:collapse;margin:6px 0}.inv-damage td{padding:5px 2px;border-bottom:1px solid var(--line,#664052)}.inv-damage td:last-child{text-align:right;font-weight:bold}.inv-damage summary{cursor:pointer;font-size:.8em}.inv-damage input{width:100%}@media(max-width:600px){.inv-card{grid-template-columns:1fr}.inv-damage{grid-column:1;grid-row:auto;border-left:0;padding-left:0}.inv-card>button{grid-row:auto}}
+
+/* Rules update: use the existing three themes and responsive layout. */
+.sheet-overview .sheet-stats .mana-stat{grid-column:1/-1;border-top-color:var(--violet)}
+.sheet-stats output{font-size:.85rem;margin:0;padding:8px;white-space:pre-wrap}
+#skillBudget,#specBudget,#attributeBudget{font-size:.86rem;opacity:.85;margin:.4rem 0 1rem}
+.raktasura-panel,.maneuver-panel{margin-top:30px;border-top:1px solid var(--edge);padding-top:15px}
+.maneuver-card{background:var(--panel,transparent);border:1px solid var(--edge);padding:14px;margin:12px 0}
+.maneuver-card summary{font-size:1.1rem;font-weight:bold;cursor:pointer}
+.maneuver-card fieldset{border:0;padding:0;margin:12px 0;min-width:0}
+.maneuver-card output{white-space:pre-wrap}
+.maneuver-card p{line-height:1.5}
+.maneuver-reaction{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#kdRecovery{border-top:1px solid var(--edge);padding-top:10px;margin-top:12px}
+.cibiote .maneuver-card{background:#fffaff;border-color:#d9b2e9;border-radius:18px}
+.perpetua .maneuver-card{background:#07120b;border-color:var(--edge)}
