@@ -114,3 +114,6 @@ body.custom-fog:not(.perpetua) .mist{
 .npc-power-option input{width:auto;accent-color:var(--accent)}
 .perpetua .power-card{background:#07120b}
 @media(max-width:540px){.power-fields{grid-template-columns:1fr}.power-card{padding:12px}.sheet-tabs button{min-width:0;flex:1}}
+
+
+.body-map-layout{display:grid;grid-template-columns:minmax(110px,180px) 1fr;align-items:center;gap:1rem;margin:1rem 0}.body-map-layout svg{width:100%;max-height:280px}.body-map-layout svg g{stroke:#aaa1b0;stroke-width:1.4;cursor:pointer}.body-map-layout svg g:hover,.body-map-layout svg g:focus-visible{stroke:#fff;stroke-width:3;outline:none}.body-map-regions{display:grid;gap:.35rem}.body-map-regions button{text-align:left;padding:.5rem}.body-legend{font-size:.9rem}.survival-manual{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}.survival-manual p{width:100%;margin:0}.survival-manual button{min-width:80px}@media(max-width:450px){.body-map-layout{grid-template-columns:1fr}.body-map-layout svg{max-height:210px}}
