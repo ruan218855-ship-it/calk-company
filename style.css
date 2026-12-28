@@ -117,3 +117,11 @@ body.custom-fog:not(.perpetua) .mist{
 
 
 .body-map-layout{display:grid;grid-template-columns:minmax(110px,180px) 1fr;align-items:center;gap:1rem;margin:1rem 0}.body-map-layout svg{width:100%;max-height:280px}.body-map-layout svg g{stroke:#aaa1b0;stroke-width:1.4;cursor:pointer}.body-map-layout svg g:hover,.body-map-layout svg g:focus-visible{stroke:#fff;stroke-width:3;outline:none}.body-map-regions{display:grid;gap:.35rem}.body-map-regions button{text-align:left;padding:.5rem}.body-legend{font-size:.9rem}.survival-manual{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}.survival-manual p{width:100%;margin:0}.survival-manual button{min-width:80px}@media(max-width:450px){.body-map-layout{grid-template-columns:1fr}.body-map-layout svg{max-height:210px}}
+
+/* Shared character workspace: keep the existing CALK visual language. */
+.character-manager{margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid var(--border, #55424d)}
+.character-manager .wound-tabs{margin-bottom:9px}
+.character-manager .wound-tabs button{max-width:100%;overflow-wrap:anywhere}
+.character-manager details{margin-top:14px}
+.active-sheet-select{display:block;max-width:420px;margin:0 0 6px}
+.profile-hint,.wound-character-name{font-size:.9rem;opacity:.85;margin:0 0 16px}
